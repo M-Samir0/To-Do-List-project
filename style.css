@@ -1,0 +1,86 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #9ed5fe, #e6f3ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  width: 420px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  border-radius: 15px;
+}
+.title {
+  color: #29486d;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  margin: 0px;
+}
+.Addsection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.input {
+  padding: 5px;
+  width: 250px;
+}
+.btn {
+  color: #ffff;
+  font-weight: bold;
+  background-color: #409aee;
+  border: none;
+  padding: 10px;
+  width: 70px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #2f97ff;
+}
+
+#taskList {
+  margin-top: 10px;
+}
+
+.task-wrapper hr {
+  border: none;
+  border-top: 1px solid #9aa0a6;
+  margin: 12px 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 6px;
+}
+
+.task-item span {
+  flex: 1;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: #4a5d78;
+  cursor: pointer;
+}
+
+.task-item span.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  opacity: 0.6;
+}
+
+.delete-btn:hover {
+  opacity: 1;
+}
